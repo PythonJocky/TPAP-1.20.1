@@ -176,6 +176,8 @@
 
   "tooltip.tpap.blueprint.unknown": "Unknown genus",
 
+  "entity.minecraft.villager.tpap.sculptor": "Sculptor",
+
   "creativetab.items_tab": "TPaP Items",
   "creativetab.statues_tab": "TPaP Statues",
   "creativetab.blueprints_tab": "TPaP Blueprints",
