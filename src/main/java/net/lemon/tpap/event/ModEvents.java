@@ -2,6 +2,8 @@ package net.lemon.tpap.event;
 
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
 import net.lemon.tpap.TPAP;
+import net.lemon.tpap.item.BlueprintItem;
+import net.lemon.tpap.registry.ModBlocks;
 import net.lemon.tpap.registry.ModItems;
 import net.lemon.tpap.villager.ModVillagers;
 import net.minecraft.world.entity.npc.VillagerProfession;
@@ -17,6 +19,7 @@ import java.util.List;
 
 @Mod.EventBusSubscriber(modid = TPAP.MODID)
 public class ModEvents {
+    private static List<String> genera = List.copyOf(ModBlocks.GENUS_MAP.keySet());
 
     @SubscribeEvent
     public  static  void addCustomTrades(VillagerTradesEvent event) {
@@ -32,6 +35,14 @@ public class ModEvents {
                    new ItemStack(Items.EMERALD, 7),
                    new ItemStack(ModItems.HUGE_MOLD.get(),1),
                    5,12,0.02f));
+
+           trades.get(3).add((pTrader, pRandom) -> {
+               String genus = genera.get(pRandom.nextInt(genera.size()));
+               return new MerchantOffer(
+                       new ItemStack(Items.EMERALD, 20),
+                       BlueprintItem.forGenus(genus),
+                       3, 8, 0.02f);
+           });
 
         }
 
