@@ -6,6 +6,7 @@ import net.lemon.tpap.client.sculptors.SculptorsStationDrawerScreen;
 import net.lemon.tpap.client.sculptors.SculptorsStationScreen;
 import net.lemon.tpap.client.statue.StatueBlockRenderer;
 import net.lemon.tpap.registry.*;
+import net.lemon.tpap.villager.ModVillagers;
 import net.minecraft.client.gui.screens.MenuScreens;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.EntityRenderersEvent;
@@ -36,6 +37,7 @@ public class TPAP
         ModBlockEntities.register(modEventBus);
         ModMenuTypes.register(modEventBus);
         ModLootFunctions.register(modEventBus);
+        ModVillagers.register(modEventBus);
 
         modEventBus.addListener(this::commonSetup);
 
