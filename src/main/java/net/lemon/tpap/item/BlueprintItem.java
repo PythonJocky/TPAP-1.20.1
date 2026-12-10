@@ -1,6 +1,7 @@
 package net.lemon.tpap.item;
 
 import net.lemon.tpap.registry.ModBlocks;
+import net.lemon.tpap.registry.ModItems;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.Item;
@@ -19,7 +20,7 @@ public class BlueprintItem extends Item {
     }
 
     public static ItemStack forGenus(String genus) {
-        ItemStack stack = new ItemStack(net.lemon.tpap.registry.ModItems.BLUEPRINT.get());
+        ItemStack stack = new ItemStack(ModItems.BLUEPRINT.get());
         stack.getOrCreateTag().putString(GENUS_TAG, genus);
         return stack;
     }

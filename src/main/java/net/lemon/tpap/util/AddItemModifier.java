@@ -4,6 +4,9 @@ import com.google.common.base.Suppliers;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import net.lemon.tpap.item.BlueprintItem;
+import net.lemon.tpap.registry.ModBlocks;
+import net.lemon.tpap.registry.ModItems;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.storage.loot.LootContext;
@@ -13,17 +16,28 @@ import net.minecraftforge.common.loot.LootModifier;
 import net.minecraftforge.registries.ForgeRegistries;
 import org.jetbrains.annotations.NotNull;
 
+import java.util.List;
 import java.util.function.Supplier;
 
 public class AddItemModifier extends LootModifier {
     public static final Supplier<Codec<AddItemModifier>> CODEC = Suppliers.memoize(()
             -> RecordCodecBuilder.create(inst -> codecStart(inst).and(ForgeRegistries.ITEMS.getCodec()
-            .fieldOf("item").forGetter(m -> m.item)).apply(inst, AddItemModifier::new)));
+            .fieldOf("item").forGetter(m -> m.item))
+            .and(Codec.BOOL.optionalFieldOf("random_genus", false).forGetter(m -> m.isBlueprint))
+            .apply(inst, AddItemModifier::new)));
     private Item item;
+    private final boolean isBlueprint;
 
     public AddItemModifier(LootItemCondition[] conditionsIn, Item item) {
         super(conditionsIn);
         this.item = item;
+        this.isBlueprint = false;
+    }
+
+    public AddItemModifier(LootItemCondition[] conditionsIn, Item item, boolean genus) {
+        super(conditionsIn);
+        this.item = item;
+        this.isBlueprint = genus;
     }
 
     @Override
@@ -33,7 +47,17 @@ public class AddItemModifier extends LootModifier {
                 return generatedLoot;
             }
         }
-        generatedLoot.add(new ItemStack(this.item));
+
+        if(isBlueprint && item == ModItems.BLUEPRINT.get()) {
+            List<String> genera = List.copyOf(ModBlocks.GENUS_MAP.keySet());
+
+            if(!genera.isEmpty()) {
+                String genus = genera.get(context.getRandom().nextInt(genera.size()));
+                generatedLoot.add(BlueprintItem.forGenus(genus));
+            }
+        } else {
+            generatedLoot.add(new ItemStack(this.item));
+        }
 
         return generatedLoot;
     }

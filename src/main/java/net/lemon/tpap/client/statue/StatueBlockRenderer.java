@@ -12,6 +12,7 @@ import software.bernie.geckolib.renderer.GeoBlockRenderer;
 public class StatueBlockRenderer extends GeoBlockRenderer<StatueBlockEntity> {
     public StatueBlockRenderer(BlockEntityRendererProvider.Context context) {
         super(new StatueModel());
+
     }
 
     @Override

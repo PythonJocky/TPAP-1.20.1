@@ -37,6 +37,7 @@ public class TPAP
         ModBlockEntities.register(modEventBus);
         ModMenuTypes.register(modEventBus);
         ModLootFunctions.register(modEventBus);
+        ModLootModifiers.register(modEventBus);
         ModVillagers.register(modEventBus);
 
         modEventBus.addListener(this::commonSetup);
