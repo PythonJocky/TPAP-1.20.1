@@ -79,7 +79,10 @@
   "block.tpap.shringasaurus_indicus_male": "Shringasaurus indicus (Male) Statue",
   "block.tpap.maip_macrothorax": "Maip macrothorax Statue",
   "block.tpap.equus_occidentalis": "Equus occidentalis \"Western Horse\" Statue",
-
+  "block.tpap.plectronoceras_cambria": "Plectronoceras cambria Statue",
+  "block.tpap.cladocyclus_gardneri": "Cladocyclus gardneri Statue",
+  "block.tpap.maclurina_cuneata": "Maclurina cuneata Statue",
+  "block.tpap.tatarstanichthys_bannikovi": "Tatarstanichthys bannikovi Statue",
 
 
 
@@ -167,6 +170,10 @@
   "genus.tpap.shringasaurus": "Shringasaurus",
   "genus.tpap.equus": "Equus",
   "genus.tpap.maip": "Maip",
+  "genus.tpap.cladocyclus": "Cladocyclus",
+  "genus.tpap.maclurina": "Maclurina",
+  "genus.tpap.tatarstanichthys": "Tatarstanichthys",
+  "genus.tpap.plectronoceras": "Plectronoceras",
 
 
   "moldsize.tpap.small": "Small",

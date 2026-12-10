@@ -115,7 +115,10 @@ public class ModBlocks {
     public static final RegistryObject<StatueBlock> MAIP_MACROTHORAX = registerStatue("maip_macrothorax", "maip", 21, true, MoldSize.LARGE);
     public static final RegistryObject<StatueBlock> SHRINGASAURUS_INDICUS_FEMALE = registerStatue("shringasaurus_indicus_female", "shringasaurus", 11, true, MoldSize.SMALL);
     public static final RegistryObject<StatueBlock> SHRINGASAURUS_INDICUS_MALE = registerStatue("shringasaurus_indicus_male", "shringasaurus", 11, true, MoldSize.SMALL);
-
+    public static final RegistryObject<StatueBlock> TATARSTANICHTHYS_BANNIKOVI = registerStatue("tatarstanichthys_bannikovi", "tatarstanichthys", 6, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MACLURINA_CUNEATA = registerStatue("maclurina_cuneata", "maclurina", 5, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> CLADOCYCLUS_GARDNERI = registerStatue("cladocyclus_gardneri", "cladocyclus", 6, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> PLECTRONOCERAS_CAMBRIA = registerStatue("plectronoceras_cambria", "plectronoceras", 15, true, MoldSize.SMALL);
 
     public static final RegistryObject<SculptorsStationBlock> SCULPTORS_STATION = BLOCKS.register("sculptors_station",
             () -> new SculptorsStationBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).sound(SoundType.WOOD).strength(2.5F).noOcclusion()));
