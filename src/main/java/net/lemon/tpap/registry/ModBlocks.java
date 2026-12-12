@@ -134,13 +134,13 @@ public class ModBlocks {
     public static final RegistryObject<StatueBlock> MESOSAURUS_TENUIDENS = registerStatue("mesosaurus_tenuidens", "mesosaurus", 11, true, MoldSize.SMALL);
     public static final RegistryObject<StatueBlock> KIMBERELLA_QUADRATA = registerStatue("kimberella_quadrata", "kimberella", 7, true, MoldSize.SMALL);
     public static final RegistryObject<StatueBlock> PLATYGONUS_COMPRESSUS = registerStatue("platygonus_compressus", "platygonus", 9, true, MoldSize.SMALL);
-    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_PURPLE = registerStatue("mimetaster_hexagonalis_purple", "mimetaster", 7, true, MoldSize.SMALL);
-    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_BLUE = registerStatue("mimetaster_hexagonalis_blue", "mimetaster", 7, true, MoldSize.SMALL);
-    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_YELLOW = registerStatue("mimetaster_hexagonalis_yellow", "mimetaster", 7, true, MoldSize.SMALL);
-    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_WHITE = registerStatue("mimetaster_hexagonalis_white", "mimetaster", 7, true, MoldSize.SMALL);
-    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_TAN = registerStatue("mimetaster_hexagonalis_tan", "mimetaster", 7, true, MoldSize.SMALL);
-    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_PINK = registerStatue("mimetaster_hexagonalis_pink", "mimetaster", 7, true, MoldSize.SMALL);
-    public static final RegistryObject<StatueBlock> TUDITANUS_PUNCTULATUS = registerStatue("tuditanus_punctulatus", "tuditanus", 7, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_PURPLE = registerStatue("mimetaster_hexagonalis_purple", "mimetaster", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_BLUE = registerStatue("mimetaster_hexagonalis_blue", "mimetaster", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_YELLOW = registerStatue("mimetaster_hexagonalis_yellow", "mimetaster", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_WHITE = registerStatue("mimetaster_hexagonalis_white", "mimetaster", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_TAN = registerStatue("mimetaster_hexagonalis_tan", "mimetaster", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_PINK = registerStatue("mimetaster_hexagonalis_pink", "mimetaster", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> TUDITANUS_PUNCTULATUS = registerStatue("tuditanus_punctulatus", "tuditanus", 5, true, MoldSize.SMALL);
 
 
     public static final RegistryObject<SculptorsStationBlock> SCULPTORS_STATION = BLOCKS.register("sculptors_station",
